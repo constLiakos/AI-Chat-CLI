@@ -1,3 +1,5 @@
+
+
 # AI-Chat-CLI: Terminal AI Assistant & Command Executor
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -17,7 +19,7 @@
 ## Setup
 1. Install the required dependencies by running `pip install -r requirements.txt`
 2. Create a `.env` file and set the environment variables, you can use as a reference the `.env.example` file
-3. Create a prompt file with the initial prompt for the AI assistant to respond to.
+3. Create a `config.json` file with the initial prompt for the AI assistant to respond to.
 4. Run ./install.sh to create an alias as ai.
 5. Exit terminal and open a new one
 
